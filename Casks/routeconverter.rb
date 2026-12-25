@@ -22,9 +22,9 @@ cask "routeconverter" do
 
   caveats do
     <<~EOS
-      RouteConverter.app is signed but not notarized by Apple. On first
-      launch, Gatekeeper may block it — right-click the app and choose
-      Open, or run:
+      RouteConverter.app is not notarized by Apple, so Gatekeeper blocks the
+      first launch. Open the app once, then go to System Settings > Privacy &
+      Security and choose Open Anyway, or run:
         xattr -dr com.apple.quarantine "#{appdir}/RouteConverter.app"
     EOS
   end
